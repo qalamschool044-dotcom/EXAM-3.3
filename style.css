@@ -981,3 +981,136 @@ body {
 
 
 
+
+
+
+
+
+.mm67 {
+    width: 100%;
+    background-color: #1b3764;
+    padding: 65px 20px 75px;
+}
+
+.mm68 {
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+
+
+
+.mm69 {
+    width: 22%;
+}
+
+.mm70 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.mm70 img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+.mm70 h2 {
+    color: white;
+    font-size: 23px;
+}
+
+.mm71 {
+    display: flex;
+    gap: 8px;
+}
+
+.mm71 a {
+    width: 42px;
+    height: 42px;
+    border: 1px solid #ffca42;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mm71 img {
+    width: 17px;
+    height: 17px;
+    object-fit: contain;
+}
+
+
+
+.mm72 {
+    width: 16%;
+}
+
+.mm72 h3,
+.mm73 h3,
+.mm74 h3 {
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.mm72 ul,
+.mm73 ul {
+    list-style: none;
+}
+
+.mm72 li,
+.mm73 li {
+    margin-bottom: 15px;
+}
+
+.mm72 li::before,
+.mm73 li::before {
+    content: "•••";
+    color: #ffca42;
+    font-size: 10px;
+    margin-right: 8px;
+}
+
+.mm72 a,
+.mm73 a {
+    color: #b4c3d8;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+
+
+
+.mm73 {
+    width: 22%;
+}
+
+.mm74 {
+    width: 35%;
+}
+
+.mm75 {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.mm75 h4 {
+    color: white;
+    font-size: 14px;
+    font-weight: 400;
+    min-width: 70px;
+}
+
+.mm75 p {
+    color: #b4c3d8;
+    font-size: 13px;
+    line-height: 1.7;
+}
