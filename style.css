@@ -430,3 +430,68 @@ body {
 
 
 
+
+
+
+
+
+
+
+.mm36 {
+    width: 100%;
+    padding: 70px 20px;
+    background-color: white;
+}
+
+.mm37 {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.mm37 h2 {
+    color: #1b3764;
+    font-size: 42px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.mm37 img {
+    width: 40px;
+    height: 3px;
+    object-fit: cover;
+}
+
+.mm38 {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.mm39 {
+    width: 25%;
+    text-align: center;
+}
+
+.mm39 img {
+    width: 200px;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.mm39 h3 {
+    color: #1b3764;
+    font-size: 29px;
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+
+.mm39 p {
+    color: #999999;
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+
