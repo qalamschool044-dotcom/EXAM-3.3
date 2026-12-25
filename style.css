@@ -495,3 +495,76 @@ body {
 }
 
 
+
+
+
+
+
+
+.mm40 {
+    width: 100%;
+    background-color: #1b3764;
+    padding: 45px 20px;
+}
+
+.mm41 {
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.mm42 {
+    width: 45%;
+}
+
+.mm42 h2 {
+    color: white;
+    font-size: 45px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.mm42 img {
+    width: 45px;
+    height: 3px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.mm42 p {
+    color: #b4c3d8;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    max-width: 400px;
+}
+
+.mm42 button {
+    width: 150px;
+    height: 45px;
+    background-color: transparent;
+    border: 1px solid #ffca42;
+    color: white;
+    font-family: Georgia, serif;
+    cursor: pointer;
+}
+
+.mm43 {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+.mm43 img {
+    width: 100%;
+    max-width: 430px;
+    height: 394px;
+    object-fit: contain;
+}
+
+
+
