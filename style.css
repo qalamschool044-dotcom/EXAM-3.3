@@ -811,5 +811,91 @@ body {
 }
 
 
+.mm58 {
+    width: 100%;
+    background-color: #f4f7fc;
+    padding: 65px 20px 75px;
+}
+
+.mm59 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.mm59 h2 {
+    color: #1b3764;
+    font-size: 30px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.mm59 img {
+    width: 45px;
+    height: 3px;
+    object-fit: cover;
+}
+
+.mm60 {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.mm61 {
+    background-color: white;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.mm61 > img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.mm62 {
+    padding: 20px;
+}
+
+.mm62 h3 {
+    color: #1b3764;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.mm62 p {
+    color: #999999;
+    font-size: 12px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    
+}
+
+.mm63 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.mm63 a {
+    color: #1b3764;
+    font-size: 12px;
+    text-decoration: underline;
+}
+
+.mm63 span {
+    color: #999999;
+    font-size: 10px;
+}
+.oo{
+    border-bottom: 2px solid #1b3764;
+    color: #1b3764;
+}
 
 
