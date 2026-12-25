@@ -899,3 +899,85 @@ body {
 }
 
 
+
+
+
+
+.mm64 {
+    width: 100%;
+    background-color: white;
+    padding: 65px 20px;
+}
+
+.mm65 {
+    max-width: 1150px;
+    min-height: 270px;
+    margin: auto;
+    background-color: #ffca42;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 30px;
+    text-align: center;
+}
+
+.mm65 h2 {
+    color: #1b3764;
+    font-size: 34px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.mm65 > img {
+    width: 45px;
+    height: 3px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.mm65 > p {
+    color: #1b3764;
+    font-size: 13px;
+    line-height: 1.7;
+    max-width: 500px;
+    margin-bottom: 25px;
+}
+
+.mm66 {
+    width: 80%;
+    display: flex;
+    gap: 12px;
+}
+
+.mm66 input {
+    width: 70%;
+    height: 55px;
+    padding: 0 20px;
+    border: none;
+    outline: none;
+    background-color: white;
+    color: #1b3764;
+    font-family: Georgia, serif;
+    font-size: 13px;
+}
+
+.mm66 input::placeholder {
+    color: #b7bec9;
+}
+
+.mm66 button {
+    width: 30%;
+    height: 55px;
+    background-color: #1b3764;
+    color: white;
+    border: none;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+
+
+
